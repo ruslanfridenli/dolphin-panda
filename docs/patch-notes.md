@@ -5,3 +5,4 @@
 - patch 4 — dolphin panda — crypto ledger
 - patch 5 — dolphin panda — crypto ledger
 - patch 6 — dolphin panda — crypto ledger
+- patch 7 — dolphin panda — crypto ledger
